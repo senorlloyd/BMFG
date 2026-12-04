@@ -3,6 +3,7 @@
    ============================================================ */
 
 const PRODUCTS = [
+  /*
   {
     id: "Charcuterie_Board",
     name: "Charcuterie Board",
@@ -58,4 +59,5 @@ const PRODUCTS = [
     squareLink: "https://square.link/u/REPLACE-ME",
     available: false
   }
+  */
 ]

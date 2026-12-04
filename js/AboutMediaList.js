@@ -12,5 +12,6 @@ const ABOUT_MEDIA = [
   {"type": "image", "src": "Assets/About/Media/oil%20website.JPG", "alt": "Oil website", "caption": "Oil website"},
   {"type": "image", "src": "Assets/About/Media/sander%20website.JPG", "alt": "Sander website", "caption": "Sander website"},
   {"type": "image", "src": "Assets/About/Media/tablesaw%20website.JPG", "alt": "Tablesaw website", "caption": "Tablesaw website"},
+  {"type": "image", "src": "Assets/About/Media/tree%20lighting%20setup.jpg", "alt": "Tree lighting setup", "caption": "Tree lighting setup"},
   {"type": "image", "src": "Assets/About/Media/wood%20website.JPG", "alt": "Wood website", "caption": "Wood website"}
 ];

@@ -107,7 +107,7 @@
     if (reduceMotion) pauseBtn.hidden = true;
 
     function update() {
-      captionEl.textContent = items[index].caption || "";
+      captionEl.textContent = "";
       countEl.textContent = pad(index + 1) + " / " + pad(items.length);
       slides.forEach(function (s, i) {
         var v = s.querySelector("video");

@@ -57,4 +57,5 @@ const PRODUCTS = [
     badge: "Made to order",
     squareLink: "https://square.link/u/REPLACE-ME",
     available: false
-  },
+  }
+]

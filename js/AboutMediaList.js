@@ -4,6 +4,13 @@
    Captions come from file names, or from Assets/About/Media/captions.txt. */
 
 const ABOUT_MEDIA = [
+  {"type": "image", "src": "Assets/About/Media/3%20amigos%20website.JPG", "alt": "Amigos website", "caption": "Amigos website"},
+  {"type": "image", "src": "Assets/About/Media/chopsaw%20website.JPG", "alt": "Chopsaw website", "caption": "Chopsaw website"},
+  {"type": "image", "src": "Assets/About/Media/clock%20website.JPG", "alt": "Clock website", "caption": "Clock website"},
   {"type": "image", "src": "Assets/About/Media/DSC_8198.JPG"},
-  {"type": "image", "src": "Assets/About/Media/DSC_8347.JPG"}
+  {"type": "image", "src": "Assets/About/Media/DSC_8347.JPG"},
+  {"type": "image", "src": "Assets/About/Media/oil%20website.JPG", "alt": "Oil website", "caption": "Oil website"},
+  {"type": "image", "src": "Assets/About/Media/sander%20website.JPG", "alt": "Sander website", "caption": "Sander website"},
+  {"type": "image", "src": "Assets/About/Media/tablesaw%20website.JPG", "alt": "Tablesaw website", "caption": "Tablesaw website"},
+  {"type": "image", "src": "Assets/About/Media/wood%20website.JPG", "alt": "Wood website", "caption": "Wood website"}
 ];
